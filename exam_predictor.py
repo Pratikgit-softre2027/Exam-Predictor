@@ -4,7 +4,7 @@ from sklearn.linear_model import LinearRegression
 
 # Page Configuration
 st.set_page_config(page_title="Dynamic ML Exam Predictor", page_icon="🎯", layout="wide")
-
+st.logo("logo.png.jpeg")
 st.title("🎯 Student Exam Score Predictor (Dynamic Machine Learning)")
 st.write("Upload any student dataset (CSV) to train the ML model live, or use the default dataset!")
 
